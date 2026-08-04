@@ -1,0 +1,14 @@
+Package: descriptiveStats
+Title: Descriptive Statistics
+Version: 0.1.0
+Authors@R: 
+    person("Anastasia", "Voitovich", , "anna.voitovich@yahoo.co.uk", role = c("aut", "cre"))
+Description: Calculates common statistics including mean, median, mode, first quartile (Q1),
+    third quartile (Q3), and interquartile range (IQR).
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
