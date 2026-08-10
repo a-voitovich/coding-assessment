@@ -6,10 +6,11 @@ library(gtreg)
 
 adae <- pharmaverseadam::adae
 
+# Create listing
 adae %>%
-  filter(TRTEMFL == "Y") %>%
+  filter(TRTEMFL == "Y") %>% #filtered for treatment-emergent events
   select(USUBJID, ACTARM, AETERM, AESEV, AEREL, AESTDTC, AEENDTC) %>%
-  arrange(USUBJID, AESTDTC) %>%
+  arrange(USUBJID, AESTDTC) %>% #sorted by subject and event date
   tbl_listing() %>%
   as_gt() %>%
   gt::tab_header(
