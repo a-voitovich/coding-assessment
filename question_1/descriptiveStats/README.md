@@ -15,8 +15,8 @@ stats for data sets, including mean, median, mode and quartiles.
 You can install the development version of descriptiveStats with:
 
 ``` r
-# install.packages("devtools")
-devtools::install_github("a-voitovich/descriptiveStats")
+# install.packages("pak")
+pak::pak("a-voitovich/coding-assessment/question_1/descriptiveStats")
 ```
 
 ## Functions
