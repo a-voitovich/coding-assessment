@@ -46,20 +46,40 @@ An R package providing descriptive statistics functions. Follows standard R pack
 
 ### `question_2_sdtm/` — SDTM DS Domain Creation
 
-Creates an SDTM domain from raw data using {sdtm.oak}. - `02_create_ds_domain.R` — builds the DS (Disposition) domain - `sdtm_ct.csv`.
+Creates an SDTM domain from raw data using {sdtm.oak}.
+
+`02_create_ds_domain.R` builds the DS (Disposition) domain `sdtm_ct.csv`.
 
 ### `question_3_adam/` — ADaM ADSL Dataset
 
-Derives an ADaM analysis dataset. - `create_adsl.R` — with requested variables.
+Derives an ADaM analysis dataset with requested variables with `create_adsl.R`.
 
 ### `question_4_tlg/` — Tables, Listings & Graphs
 
-Generates the TLG outputs. - `01_create_ae_summary_table.R` — AE summary table → `ae_summary_table.html` - `02_create_visualizations.R` — figures → `plot1.png`, `plot2.png` - `03_create_listings.R` — AE listing → `ae_listings.html`
+Generates the TLG outputs for summary of Adverse Events.
+
+`01_create_ae_summary_table.R` generates AE summary table: `ae_summary_table.html`
+
+`02_create_visualizations.R` generates AE summary figures: `plot1.png`, `plot2.png`
+
+`03_create_listings.R` generates AE listing: `ae_listings.html`
 
 ### `question_5_api/` — API
 
-A RESTful API for clinical trial data. - `main.py` — API entry point - `adae.csv` — input data - `README.md` — intructions for running API locally
+A RESTful API for clinical trial data.
+
+`question5.py` generates API entry point
+
+`adae.csv` input data
+
+`README.md` containts instructions for running API locally
 
 ### `question_6_genai/` — GenAI Clinical Data Assistant
 
-A Generative AI assistant for querying the clinical trial dataset. - `clinical_data_assistant.py` — main application - `test_script.py` — tests - `adae.csv` — input data
+A Generative AI assistant for querying the clinical trial dataset.
+
+`clinical_data_assistant.py` generates main application
+
+`adae.csv` input data
+
+`test_script.py` tests clinical data assistant
